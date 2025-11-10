@@ -1,5 +1,3 @@
-# src/analisis.py
-
 import pandas as pd
 
 def resumen_general(df: pd.DataFrame):

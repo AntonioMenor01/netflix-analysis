@@ -36,7 +36,7 @@ Los gráficos se guardarán automáticamente en la carpeta imagenes/.
 
 ![Películas vs Series](imagenes/tipos_contenido.png)
 
-Se observa la proporción de contenido tipo `Movie` y `TV Show`.
+Se observa la proporción de contenido tipo **Películas** y **Series**.
 
 ---
 
@@ -64,12 +64,30 @@ Los géneros más frecuentes en el catálogo de Netflix (Top 10).
 
 ---
 
+### 3.5 Distribución de duración de palículas
+![Distribución de duración de películas](imagenes/duracion_peliculas.png)
+
+Se observa la mayoría de las películas tienen una duración de entre 60 y 150 minutos
+
+---
+
+### 3.6 Boxplot de duración de películas
+
+![Boxplot duración](imagenes/boxplot_duracion_tipo.png)
+
+Comparativa de duración para identificar valores atípicos y rangos comunes.
+
+---
+
 ## 4. Conclusiones
 
 - La mayor parte del contenido en Netflix son **películas**.  
 - Se observa un aumento significativo de lanzamientos en los últimos años.  
 - Los principales países productores son [rellenar según tu análisis].  
-- Los géneros más comunes son [rellenar según tu análisis].  
+- Los géneros más comunes son [rellenar según tu análisis].
+- La mayoría de las películas duran entre 60 y 150 minutos.
+- Se identifican pocos títulos extremadamente largos o cortos.
+
 
 ---
 

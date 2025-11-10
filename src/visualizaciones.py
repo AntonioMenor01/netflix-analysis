@@ -3,7 +3,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import os
 
-# Configuración estética global
 sns.set(style="whitegrid")
 plt.rcParams["figure.figsize"] = (10, 6)
 
@@ -106,4 +105,3 @@ def correlacion_duracion_tipo(df: pd.DataFrame):
     plt.title("Duración de películas en Netflix")
     plt.ylabel("Duración (minutos)")
     guardar_grafico("boxplot_duracion_tipo.png")
-

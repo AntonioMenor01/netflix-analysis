@@ -5,14 +5,14 @@ from src.analisis import resumen_general, contar_tipos, lanzamientos_por_anio, p
 from src.visualizaciones import grafico_tipos, grafico_lanzamientos_por_anio, grafico_paises, grafico_generos, distribucion_duracion, correlacion_duracion_tipo
 
 def main():
-    # 1️⃣ Cargar datos
+    # 1. Cargar datos
     ruta_dataset = "data/netflix_titles.csv"
     df = cargar_datos(ruta_dataset)
 
-    # 2️⃣ Limpiar datos
+    # 2. Limpiar datos
     df_limpio = limpiar_datos(df, guardar_csv=True)
 
-    # 3️⃣ Análisis exploratorio
+    # 3. Análisis exploratorio
     print("\n--- Resumen General ---")
     resumen_general(df_limpio)
 
@@ -28,13 +28,13 @@ def main():
     print("\n--- Top géneros ---")
     generos_populares(df_limpio)
 
-    # 4️⃣ Visualizaciones básicas
+    # 4. Visualizaciones básicas
     grafico_tipos(df_limpio)
     grafico_lanzamientos_por_anio(df_limpio)
     grafico_paises(df_limpio)
     grafico_generos(df_limpio)
 
-    # 5️⃣ Visualizaciones avanzadas
+    # 5. Visualizaciones avanzadas
     distribucion_duracion(df_limpio)
     correlacion_duracion_tipo(df_limpio)
 
